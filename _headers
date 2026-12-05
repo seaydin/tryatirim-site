@@ -1,0 +1,12 @@
+# Response headers Cloudflare Pages adds to every path.
+/*
+  # Loads nothing but this site's own styles and images: no scripts, no forms, no framing.
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  # Browsers must not guess a file's type and run it as something else.
+  X-Content-Type-Options: nosniff
+  # Sites linked from here are not told where the visitor came from.
+  Referrer-Policy: no-referrer
+  # Turns off device features no page here uses.
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), accelerometer=(), gyroscope=(), magnetometer=()
+  # For a year, browsers use HTTPS only, on every subdomain too.
+  Strict-Transport-Security: max-age=31536000; includeSubDomains

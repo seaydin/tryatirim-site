@@ -1,0 +1,2 @@
+# Serves the policy at /privacy itself; Pages would redirect to /privacy/ first.
+/privacy /privacy/ 200
